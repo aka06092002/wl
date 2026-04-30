@@ -84,11 +84,11 @@ body { padding:161px 0 80px; background:#121817 url(../img/layout/dark-burst.jpg
 .content .alert label { padding-left:20px; background:url(../img/layout/icon-alert.png) no-repeat 0 50%; font-weight:bold; color:#fff; text-transform:uppercase; }
 
 /* CONTENT COLOR SCHEMES */
-.green  h2.active { background:#97c00e !important; }
-.yellow h2.active { background:#f1b600 !important; }
-.orange h2.active { background:#ec810d !important; }
-.red    h2.active { background:#d03333 !important; }
-.purple h2.active { background:#c32dac !important; }
+.green  h2.active { background:#cfd3d6 !important; }
+.yellow h2.active { background:#cfd3d6 !important; }
+.orange h2.active { background:#cfd3d6 !important; }
+.red    h2.active { background:#cfd3d6 !important; }
+.purple h2.active { background:#cfd3d6 !important; }
 .green  .content a { color:#97c00e; }
 .yellow .content a { color:#f1b600; }
 .orange .content a { color:#ec810d; }
